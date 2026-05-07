@@ -1,0 +1,154 @@
+#section_2 {
+    background-color: transparent;
+}
+
+/* صورة الجامعة داخل الكارت (أكبر وتملأ الكارت) */
+.custom-block-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* تحديد حجم الشعار (لجعله أصغر وعدم تأثير الكود السابق عليه) */
+.custom-block-image.logo {
+    width: 100px; /* يمكنك تحديد الحجم الذي يناسبك */
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+/* النص بجانب اللوجو */
+.logo-text-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* اسم الجامعة */
+.university-info h5 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* وصف الجامعة */
+.university-description {
+    margin-top: 0;
+}
+
+.university-description p.description {
+    font-size: 1rem;
+    color: #333;
+    margin: 0;
+}
+
+/* كارت الجامعة */
+.university-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+    width: 400px;
+    padding: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-block {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    background-color: white;
+    overflow: visible;
+    padding: 15px;
+}
+
+/* تحريك الصورة عند التحويم */
+.university-card:hover .custom-block-image {
+    transform: scale(1.1);
+}
+
+/* أزرار التمرير */
+.scroll-btn {
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #007bff;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.scroll-btn:hover {
+    background-color: #1a237e;
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.scroll-left {
+    left: 10px;
+}
+
+.scroll-right {
+    right: 10px;
+}
+
+/* غلاف التمرير الأفقي */
+.horizontal-scroll-wrapper {
+    position: relative;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+    display: flex;
+    gap: 15px;
+    scroll-padding: 10px;
+}
+
+.horizontal-scroll-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+.horizontal-scroll-wrapper::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 4px;
+}
+
+/* استجابة للجوال */
+@media (max-width: 767px) {
+    .university-card {
+        width: 100%;
+    }
+
+    .scroll-btn {
+        display: none;
+    }
+
+    .logo-text-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .custom-block-image {
+        margin-bottom: 10px;
+    }
+
+    .university-info h5 {
+        font-size: 1rem;
+    }
+
+    .university-description p.description {
+        font-size: 0.9rem;
+    }
+}

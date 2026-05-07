@@ -1,0 +1,195 @@
+  /* التصميم العام */
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: #f0f8ff;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.title::before {
+content: '\f19c'; /* أيقونة جامعة من FontAwesome */
+font-family: 'Font Awesome 5 Free';
+margin-left: 10px;
+}
+
+/* الجزء العلوي بخلفية زرقاء */
+.header-section {
+    background: linear-gradient(135deg,#336699,#003366);
+    padding: 2rem;
+    color: white;
+    text-align: center;
+}
+
+.header-section .title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.header-section .title::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background: white;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.header-section h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+/* تنسيق الحقول */
+.form-section {
+    padding: 2rem;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: bold;
+}
+/* تنسيق الأيقونة داخل الحقل */
+.input-group i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+}
+
+.input-group input {
+    padding-left: 30px; /* ترك مساحة للأيقونة */
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 40px 12px 12px; /* إضافة مساحة للأيقونات */
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: all 0.3s;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1e3799;
+    box-shadow: 0 0 8px rgba(30, 55, 153, 0.2);
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* تنسيق زر رفع الملف */
+.upload-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    background-color: #f0f0f0;
+    color: #333;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    transition: all 0.3s;
+}
+
+.upload-btn:hover {
+    background-color: #e0e0e0;
+}
+
+#logo-preview {
+    display: none;
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    margin-top: 10px;
+}
+
+/* تنسيق زر الحفظ */
+.submit-btn {
+    width: 20%;
+    padding: 14px;
+    font-size: 14px;
+    background-color: #1e3799;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    transition: all 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #0c2461;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(30, 55, 153, 0.3);
+}
+
+/* تنسيق وسائل التواصل الاجتماعي */
+.social-inputs {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.social-inputs .input-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.social-inputs .input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: bold;
+}
+
+.social-inputs input {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* أيقونات وسائل التواصل */
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    font-size: 1.2rem;
+}
+
+.input-icon.whatsapp { color: #25D366; }
+.input-icon.facebook { color: #1877F2; }
+.input-icon.instagram { color: #E4405F; }

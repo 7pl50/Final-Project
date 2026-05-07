@@ -1,0 +1,182 @@
+.register {
+    background: -webkit-linear-gradient(left, #336699, #003366);
+    margin-top: 5%;
+    padding: 5%;
+    border-radius: 15px;
+}
+
+  /* CSS لإظهار أيقونة العين داخل الحقل على اليسار */
+    .position-relative {
+        position: relative;
+    }
+    .toggle-password {
+        position: absolute;
+        top: 50%;
+        left: 15px; /* بدل right صار left */
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #999;
+        user-select: none;
+        z-index: 10;
+    }
+    .toggle-password:hover {
+        color: #333;
+    }
+
+    /* لو حابب تعطي حقل الإدخال padding من الجهة اليسار عشان الأيقونة ما تغطي النص */
+    input.form-control {
+        padding-left: 40px; /* مثلاً 40px يترك مساحة للأيقونة */
+    }
+
+.register-left {
+    text-align: right;
+    color: #fff;
+    margin-top: 4%;
+}
+
+.register-left input {
+    border: none;
+    border-radius: 1.5rem;
+    padding: 2%;
+    width: 60%;
+    background: #f8f9fa;
+    font-weight: bold;
+    color: #383d41;
+    margin-top: 30%;
+    margin-bottom: 3%;
+    cursor: pointer;
+}
+
+.register-right {
+    background: #f8f9fa;
+    text-align: right;
+    border-top-left-radius: 10% 50%;
+    border-bottom-left-radius: 10% 50%;
+}
+
+h3, h2, p {
+    text-align: right;
+}
+
+input[type="text"], input[type="email"], input[type="password"], select {
+    text-align: right;
+}
+
+/* تأثير الحركة على الصورة */
+.register-left img {
+    margin-top: 15%;
+    margin-bottom: 5%;
+    width: 25%;
+    -webkit-animation: mover 2s infinite alternate;
+    animation: mover 1s infinite alternate;
+}
+
+@-webkit-keyframes mover {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-20px); }
+}
+
+@keyframes mover {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-20px); }
+}
+
+.register-left p {
+    font-weight: lighter;
+    padding: 12%;
+    margin-top: -9%;
+}
+
+.register .register-form {
+    padding: 10%;
+    margin-top: 10%;
+}
+
+/* زر التسجيل */
+.btnRegister {
+    float: right;
+    margin-top: 10%;
+    border: none;
+    border-radius: 1.5rem;
+    padding: 2%;
+    background: #336699;
+    color: #fff;
+    font-weight: 600;
+    width: 50%;
+    cursor: pointer;
+}
+
+/* تأثير التفاعل مع الأزرار */
+input[type="button"]:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+.btnRegister:hover {
+    background-color: rgb(2, 65, 133);
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* تصميم التبويبات */
+.register .nav-tabs {
+    margin-top: 3%;
+    border: none;
+    background: #336699;
+    border-radius: 1.5rem;
+    width: 28%;
+    float: right;
+}
+
+.register .nav-tabs .nav-link {
+    padding: 2%;
+    height: 34px;
+    font-weight: 600;
+    color: #fff;
+    border-top-right-radius: 1.5rem;
+    border-bottom-right-radius: 1.5rem;
+}
+
+.register .nav-tabs .nav-link:hover {
+    border: none;
+}
+
+.register .nav-tabs .nav-link.active {
+    width: 100px;
+    color: #336699;
+    border: 2px solid #336699;
+    border-top-left-radius: 1.5rem;
+    border-bottom-left-radius: 1.5rem;
+}
+
+/* العنوان */
+.register-heading {
+    text-align: center;
+    margin-top: 8%;
+    margin-bottom: -15%;
+    color: #495057;
+}
+
+/* الحقول */
+.form-group input[type="text"] {
+    width: 100%;
+    height: 40px;
+}
+
+/* إضافة بعض التباعد بين الحقول */
+.register-form .form-group {
+    margin-bottom: 20px;
+}
+
+/* عرض رسائل الخطأ */
+.invalid-feedback {
+    font-size: 0.9rem;
+    color: #dc3545;
+    display: block;
+}
+
+/* إضافة تفاعل عند تركيز المستخدم على الحقل */
+.form-control:focus {
+    border-color: #336699;
+    box-shadow: 0 0 5px rgba(51, 102, 153, 0.5);
+}

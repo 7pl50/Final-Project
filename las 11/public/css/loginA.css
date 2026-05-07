@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #eeeff1;
+  font-family: 'Montserrat', sans-serif;
+  direction: rtl;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container {
+  width: 800px;
+  height: 500px;
+  display: flex;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25),
+              0 10px 10px rgba(0, 0, 0, 0.22);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* جعل العرض متساوي بين الجانبين */
+.image-side, .form-side {
+  width: 50%;
+  height: 100%;
+}
+
+/* القسم الخاص بالصورة */
+.image-side {
+  background-color: #003366;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-icon-big {
+  font-size: 180px;
+  color: #ffffff;
+}
+
+/* القسم الخاص بالفورم */
+.form-side {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-icon-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #003366;
+  font-size: 16px;
+}
+
+input {
+  background-color: #e0f2f1;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  padding: 12px 20px 12px 40px;
+  width: 100%;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #003366;
+  outline: none;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  text-align: right;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+button {
+  border-radius: 25px;
+  border: none;
+  background-color: #003366;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 12px 45px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #005bb5;
+}
+.admin-image {
+  width: 452px;
+  height: auto;
+}

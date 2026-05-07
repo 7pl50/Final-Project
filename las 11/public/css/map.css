@@ -1,0 +1,85 @@
+/* تعيين أبعاد الخريطة */
+#map {
+    height: 500px;
+    width: 100%;
+}
+
+/* تخصيص العنوان أو القسم الخاص بالخريطة */
+.map-section {
+    padding: 60px 0;
+    background-color:#eeeff1;
+}
+
+.map-section h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+/* تعيين أبعاد الخريطة */
+#map {
+    height: 500px;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* تخصيص سكشن الخريطة */
+.map-section {
+    padding: 60px 0;
+    background-color: #eeeff1;
+}
+
+.map-section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: 'Montserrat', sans-serif;
+}
+/* ======== تنسيق الخريطة ======== */
+#map {
+    height: 500px;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* ======== تخصيص تصميم القسم الخاص بالخريطة ======== */
+.map-section {
+    padding: 60px 0;
+    background-color: #eeeff1;
+}
+
+.map-section h2 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ======== CSS للأيقونة الجامعية ======== */
+.university-icon {
+    position: relative;
+    width: 24px;
+    height: 30px;
+    background-color: #2C3E50; /* لون المبنى */
+    border-radius: 3px 3px 0 0;
+    border: 2px solid #34495E;
+}
+
+.university-icon:before {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 6px;
+    background-color: #34495E; /* سقف المبنى */
+    top: -6px;
+    left: 7px;
+    border-radius: 2px;
+}
+
+.university-icon:after {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 10px;
+    background-color: #3498DB; /* باب المبنى */
+    bottom: -10px;
+    left: 6px;
+    border-radius: 5px;
+}
